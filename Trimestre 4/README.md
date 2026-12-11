@@ -1,5 +1,5 @@
-# Trimestre 4
+# MANGATA — Trimestre 4
 
-Proyecto Mangata — Claus Gonzalez
+Claus Mauricio González Avella — SENA ADSO — Ficha 3278643
 
-Espacio para organizar las actividades, talleres y evidencias de formación del trimestre 4.
+Repositorios de código e historial Git enlazados. No se duplican los fuentes.
