@@ -1,5 +1,5 @@
-# Trimestre 2
+# MANGATA — Trimestre 2
 
-Proyecto Mangata — Claus Gonzalez
+Claus Mauricio González Avella — SENA ADSO — Ficha 3278643
 
-Espacio para organizar las actividades, talleres y evidencias de formación del trimestre 2.
+Se conservan las versiones originales y las correcciones del plan por separado. No se afirma que todos los modelos coincidan con la base actual.
