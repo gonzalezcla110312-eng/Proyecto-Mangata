@@ -6,4 +6,4 @@
 
 ![Swagger de MANGATA](Evidencia_Swagger_MANGATA.png)
 
-Captura del 11 de diciembre de 2026: API versión 3.0.0, OpenAPI 3.0, servidor local y operaciones GET, POST y PUT. La captura acredita documentación, no ejecución exitosa de todas las operaciones.
+
