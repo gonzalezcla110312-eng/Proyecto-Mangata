@@ -1,5 +1,7 @@
-# Trimestre 5
+[Frontend React](https://github.com/gonzalezcla110312-eng/LogicLab-frontend)
 
-Proyecto Mangata — Claus Gonzalez
+[Backend Express](https://github.com/gonzalezcla110312-eng/LogicLab-backend)
 
-Espacio para organizar las actividades, talleres y evidencias de formación del trimestre 5.
+[Repositorio Flutter](https://github.com/gonzalezcla110312-eng/LogicLab-Movil-Flutter)
+
+Capturas de ejecución móvil y validación completa pendientes de recuperar.
