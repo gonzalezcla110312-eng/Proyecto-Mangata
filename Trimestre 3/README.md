@@ -1,5 +1,5 @@
-# Trimestre 3
+# MANGATA — Trimestre 3
 
-Proyecto Mangata — Claus Gonzalez
+Claus Mauricio González Avella — SENA ADSO — Ficha 3278643
 
-Espacio para organizar las actividades, talleres y evidencias de formación del trimestre 3.
+Scripts originales y del plan separados. Revisar datos de prueba antes de ejecutar; no ejecutar sobre producción. Frontend enlazado; falta identificar evidencia histórica del prototipo HTML/CSS.

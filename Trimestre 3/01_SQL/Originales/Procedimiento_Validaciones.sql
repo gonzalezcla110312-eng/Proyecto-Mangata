@@ -1,0 +1,41 @@
+SET @id_usuario_buscar = 1;
+SET @password_probar = 'pass123';
+
+SELECT 
+    u.id_Usuarios_Restaurante,
+    u.Nombre,
+    u.Contraseña_hash,
+    SUBSTRING_INDEX(u.Contraseña_hash, ':', 1) AS salt,
+    SUBSTRING_INDEX(u.Contraseña_hash, ':', -1) AS hash
+INTO 
+    @id_usuario,
+    @nombre,
+    @hash_completo,
+    @salt,
+    @hash_guardado
+FROM Usuarios_Restaurante u
+WHERE u.id_Usuarios_Restaurante = @id_usuario_buscar;
+
+SELECT 
+    @id_usuario_buscar AS id_usuario,
+    @nombre AS nombre,
+    @hash_completo AS hash_completo,
+    @salt AS salt_extraido,
+    @hash_guardado AS hash_guardado;
+    
+    SET @resultado = FALSE;
+
+CALL p_validar_contraseña_sha2(
+    @password_probar,
+    @hash_completo,
+    @resultado
+);
+
+SELECT 
+    @id_usuario_buscar AS id_usuario,
+    @password_probar AS contraseña_probada,
+    @resultado AS es_valida,
+    CASE @resultado 
+        WHEN 1 THEN 'CONTRASEÑA CORRECTA - Acceso permitido'
+        WHEN 0 THEN 'CONTRASEÑA INCORRECTA - Acceso denegado'
+    END AS resultado_legible;
