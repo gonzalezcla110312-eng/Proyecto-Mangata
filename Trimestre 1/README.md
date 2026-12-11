@@ -1,5 +1,5 @@
-# Trimestre 1
+# MANGATA — Trimestre 1
 
-Proyecto Mangata — Claus Gonzalez
+Claus Mauricio González Avella — SENA ADSO — Ficha 3278643
 
-Espacio para organizar las actividades, talleres y evidencias de formación del trimestre 1.
+Presentación original (incluye BPMN según el autor), requerimientos y prototipo. El formulario no acredita resultados estadísticos suficientes.
